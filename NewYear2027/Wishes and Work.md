@@ -1,0 +1,10 @@
+- Hoàn thành kì thi CKA vào cuối tháng 3.
+- Thi chứng chỉ Associate AWS + Professional (deadline tháng 12).
+- Kiếm được tiền từ job freelance.
+- Follow mọi công nghệ vì cũng ko biết trước được điều gì sẽ diễn ra.
+- Bước vào FinTech và kiểm soát được dòng tiền làm ra, tiêu thụ.
+- Đi 1 nơi nào đó thật đẹp.
+- Chăm sóc sức khỏe thật tốt.
+- Commit liên tục và start up được 1 team.
+- Yêu Quỳnh thật nhiều, lo lắng cho em.
+- Code thật nhiều và hoàn thành các dự án của công ty thật tốt.
